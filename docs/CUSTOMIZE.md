@@ -310,7 +310,7 @@ Understanding al-folio's technology stack will help you better customize and ext
   - `jekyll-tabs`: Adds tabbed content support
   - `jekyll-toc`: Automatically generates table of contents for pages with headers
   - `jemoji`: Converts emoji shortcodes to emoji images
-  - Other utilities: `jekyll-link-attributes`, `jekyll-imagemagick`, `jekyll-twitter-plugin`, `jekyll-get-json`, and more
+  - Other utilities: `jekyll-link-attributes`, `jekyll-imagemagick`, `jekyll-get-json`, and more
 
 - **Python**: Used for utility scripts like citation updates via Google Scholar (located in `bin/`)
 
