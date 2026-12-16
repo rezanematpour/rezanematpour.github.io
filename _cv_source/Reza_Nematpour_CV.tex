@@ -1,0 +1,483 @@
+
+
+% !TEX TS-program = pdflatex
+
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=0.65in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{charter}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{needspace}
+\usepackage{tabularx}
+\usepackage[hidelinks]{hyperref}
+\IfFileExists{fontawesome5.sty}{%
+  \usepackage{fontawesome5}
+  \newcommand{\emailicon}{\faEnvelope}
+  \newcommand{\linkedinicon}{\faLinkedin}
+}{%
+  \newcommand{\emailicon}{\textnormal{@}}
+  \newcommand{\linkedinicon}{\textbf{in}}
+  \newcommand{\faLink}{}
+}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\hypersetup{pdftitle={Reza Nematpour Ganjehlou -- Curriculum Vitae},pdfauthor={Reza Nematpour Ganjehlou}}
+\definecolor{navy}{RGB}{0,0,100}
+\pagestyle{plain}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedright
+\clubpenalty=10000
+\widowpenalty=10000
+\urlstyle{same}
+\titleformat{\section}{\large\bfseries\color{navy}}{}{0pt}{}[{\color{navy}\titlerule[0.3pt]}]
+\titlespacing*{\section}{0pt}{11pt}{9pt}
+% Entries are inset 10pt from section headings.
+\newenvironment{entries}{\begin{list}{}{\setlength{\leftmargin}{10pt}%
+  \setlength{\rightmargin}{0pt}\setlength{\itemsep}{0pt}%
+  \setlength{\parsep}{0pt}\setlength{\topsep}{0pt}}\item[]}{\end{list}}
+\newcommand{\entry}[2]{%
+  \par\noindent
+  \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash\bfseries}X
+    @{\hspace{12pt}}r@{}}
+    #1 & \textbf{#2}
+  \end{tabularx}\par
+}
+\newcommand{\subtitle}[1]{\textit{#1}\par}
+\newcommand{\entrygap}{\par\vspace{9pt}}
+\newcommand{\coursegap}{\par\vspace{5pt}}
+
+
+\setlist[itemize,1]{label=\textbullet,leftmargin=20pt,labelsep=5pt,
+  topsep=3pt,itemsep=-1pt,parsep=0pt,partopsep=0pt}
+
+\setlist[itemize,2]{label=$\circ$,leftmargin=22pt,labelsep=5pt,
+  topsep=3pt,itemsep=3pt,parsep=0pt,partopsep=0pt}
+  
+  \newcommand{\talk}[3]{%
+  \par\noindent
+  \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X
+    @{\hspace{12pt}}r@{}}
+    #1 & {\small #2}
+  \end{tabularx}\par
+  {\small\itshape #3}\par
+  \vspace{2pt}
+}
+
+  
+
+
+\begin{document}
+\begin{center}
+  {\fontsize{24.88}{30}\selectfont\color{navy} Reza Nematpour}\par
+  \vspace{9.2pt}
+  {\color{navy}\hrule height 0.3pt}
+  \vspace{1pt}
+  {\footnotesize
+    \href{mailto:r.nematpour.g@gmail.com}{\emailicon\ r.nematpour.g@gmail.com}
+    \quad
+    \href{https://linkedin.com/in/rezanematpour}{\linkedinicon\ linkedin.com/in/rezanematpour}}\par
+  \vspace{1pt}
+  {\color{navy}\hrule height 0.3pt}
+\end{center}
+\vspace{-3.7pt}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+									%Education%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\section{Education}
+\begin{entries}
+
+\entry{Master's Degree -- University of Tehran}
+{Sep 2023 -- Dec 2026 (expected)}
+\subtitle{Computer Engineering -- Algorithms and Computation}
+School of Engineering Science, College of Engineering\par
+GPA: 18.17/20\par
+Selected Graduate Coursework:
+Advanced Algorithms,
+Randomized Algorithms,
+Approximation Algorithms,
+Graph and Network Algorithms,
+Online and Internet Algorithms,
+Machine Learning Algorithms,
+Quantum Machine Learning,
+Distributed Systems
+
+\coursegap
+
+\entry{Bachelor's Degree -- University of Tehran}
+{Sep 2018 -- Sep 2022}
+\subtitle{Economics}
+Faculty of Economics\par
+GPA: 16.84/20\par
+
+\end{entries}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+									%Research Interests%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\section{Research Interests}
+\begin{entries}
+Mathematical Foundations of Machine Learning,
+Quantum Computing and Algorithms,
+Inductive Biases and Learning Dynamics,
+Algorithm Design and Analysis,
+Algorithmic Game Theory,
+Quantitative Finance,
+Time-Series Analysis
+\end{entries}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+									%Research Experience%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Research Experience}
+\begin{entries}
+
+\entry{Independent Research Project -- University of Tehran}
+{Sep 2026 -- Present}
+\subtitle{``Mathematical Structure and Learning Behavior of
+Variational Quantum Models: A Realized Variance Forecasting Study''}
+Manuscript in preparation\par
+Supervisor: Dr. Ali Fahim
+
+\begin{itemize}
+  \item Investigating how mathematical structure, architectural design, and training mechanisms govern the expressivity, inductive biases, learning dynamics, and generalization of variational quantum models, using realized variance forecasting as an empirical testbed.
+  
+  \item Deriving functional representations of parameterized quantum circuits and characterizing their accessible frequency spectra, Fourier coefficient constraints, and cross-feature interactions across encoding Hamiltonians, data re-uploading schemes, entanglement topologies, and gate parameterizations.
+
+  \item Examining how initialization, parameterization, and learning objectives influence gradients, loss landscapes, convergence, and learned functions, distinguishing architectural limitations from optimization-induced learning biases.
+
+\end{itemize}
+
+\entrygap
+
+\entry{Master's Thesis -- University of Tehran}
+{Jan 2025 -- Dec 2026 (expected)}
+\subtitle{``Investigation and Development of Novel Quantum
+Generative Adversarial Networks for Financial Time-Series
+Forecasting''}
+Supervisor: Dr. Zahra Shaterzadeh-Yazdi\par
+Advisor: Dr. Ali Fahim
+
+\begin{itemize}
+  \item Developed hybrid quantum–classical conditional GANs with QLSTM and hardware-efficient parameterized quantum circuit generators for distributional forecasting and uncertainty quantification.
+
+  \item Adapted and integrated economics-driven adversarial
+  learning objectives into quantum generative models, combining
+  statistical forecasting accuracy, profitability, and risk-adjusted
+  performance, with gradient norm matching to balance competing
+  optimization objectives.
+
+  \item Investigated how different combinations of adversarial
+  learning objectives influence gradient stability, mode collapse,
+  learning dynamics, and the statistical properties of generated
+  conditional distributions.
+
+\end{itemize}
+
+\entrygap
+
+
+\entry{Researcher -- University of Tehran}{Feb 2024 -- May 2024}
+\subtitle{Laboratory of Systems Biology and Bioinformatics (LBB)}
+\subtitle{``Game-Theoretic Analysis of Viral Immune Escape
+with Learning-Based Computational Approximation''}
+Supervisor: Prof. Ali Masoudi-Nejad
+
+\begin{itemize}
+  \item Investigated game-theoretic formulations of virus--host
+  immune system interactions, focusing on the mathematical
+  modeling of strategic interactions within biological systems.
+
+  \item Analyzed the computational limitations of game-theoretic
+  models arising from combinatorial state-space growth,
+  investigating the feasibility of exact computational approaches.
+
+  \item Explored machine learning-based approximation methods
+  as alternatives to computationally prohibitive exact approaches,
+  investigating their potential to improve the tractability of
+  combinatorial problems.
+\end{itemize}
+
+\end{entries}
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+									%Teaching Experience%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Teaching Experience}
+\begin{entries}
+
+
+
+\entry{Teaching Assistant -- University of Tehran}
+{Aug 2026 -- Present}
+\subtitle{Quantum Algorithms and Computation}
+Course instructor: Dr. Zahra Shaterzadeh-Yazdi\par
+
+\begin{itemize}
+  \item Designed the complete curriculum and all lecture materials for master's and doctoral students from physics, computer science, and electrical engineering.
+
+  \item Deliver research-based lectures adapted to diverse academic backgrounds, advise the instructor weekly, design quantum programming assignments, and assist in supervising student research projects.
+
+\end{itemize}
+
+\entrygap
+
+
+
+\entry{Teaching Assistant -- University of Tehran}
+{Sep 2024 -- Jan 2025}
+\subtitle{Advanced Algorithms}
+Course instructor: Dr. Ali Moieni\par
+
+\begin{itemize}
+  \item Assisted in teaching graduate-level algorithmic game theory, covering mechanism design and strategic decision-making in multi-agent systems.
+
+  \item Designed problem sets and tutorial sessions emphasizing mathematical reasoning and algorithmic problem-solving in game theory.
+\end{itemize}
+
+\entrygap
+
+
+\entry{Teaching Assistant -- University of Tehran}{Sep 2024 -- Jan 2025}
+\subtitle{Distributed Systems}
+Course instructor: Dr. Ali Kamandi\par
+\begin{itemize}
+  \item Developed graduate-level teaching materials and designed and graded assignments and examinations.
+  \item Designed and evaluated practical projects, guiding students through distributed computing concepts and software implementation.
+\end{itemize}
+
+\entrygap
+
+\entry{Instructor -- University of Tehran}{Sep 2024 -- Jan 2025}
+\subtitle{Smart Contract Development}
+Supervisor: Dr.\ Ali Kamandi\par
+\begin{itemize}
+  \item Introduced and independently taught the University of Tehran's first smart contract development course for master's students, covering cryptographic foundations, decentralized applications, and software testing and verification.
+  \item Designed assignments and testnet-based projects, guiding students from conceptual design to implementation.
+\end{itemize}
+
+\entrygap
+
+\entry{Teaching Assistant -- University of Tehran}{Jan 2024 -- Jun 2024}
+\subtitle{Economics of Engineering}
+Course instructor: Dr.\ Ali Kamandi\par
+\begin{itemize}
+  \item Independently designed and graded assignments and examinations for undergraduate students across engineering disciplines.
+  \item Guided students in applying economic analysis and decision-making methods to evaluate startup ideas through their final projects.
+\end{itemize}
+
+\entrygap
+
+\entry{Teaching Assistant -- University of Tehran}{Sep 2020 -- Jan 2022}
+\subtitle{Computer Use in Economics}
+Course instructors: Dr. Mehdi Naji and Saeed Saffari\par
+\begin{itemize}
+   \item Assisted instructors in teaching Python, R, and Stata for economic and financial data analysis over three consecutive semesters.
+  \item Held tutoring sessions and provided technical assistance on statistical programming and applied econometrics.
+\end{itemize}
+\entrygap
+\end{entries}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+									%Talks%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Selected Talks}
+\begin{entries}
+
+\talk{Quantum Models as Fourier Series}
+{Oct 2026}
+{University of Tehran Quantum Science and Technology Group}
+
+\talk{Quantum Machine Learning: Advantages \& Limitations}
+{Aug 2026}
+{University of Tehran Quantum Science and Technology Group}
+
+\talk{Quantum Computing: Mathematical, Complexity-Theoretic,
+and Algorithmic Advantages and Limitations}
+{Aug 2026}
+{University of Tehran Quantum Science and Technology Group}
+
+\talk{Generative Machine Learning: From Discriminative to
+Generative Models --- VAE, GAN, and Diffusion}
+{Jun 2026}
+{University of Tehran Quantum Science and Technology Group}
+
+\talk{Deep Learning for Sequential Data: An Introduction
+to RNN, GRU, LSTM, and Transformers}
+{May 2026}
+{University of Tehran Quantum Science and Technology Group}
+
+\talk{Cryptography: From RSA to Zero-Knowledge Proofs}
+{Nov 2025}
+{School of Engineering Science, University of Tehran}
+
+\talk{Generative Adversarial Learning}
+{Nov 2024}
+{School of Engineering Science, University of Tehran}
+
+\talk{The Gambler's Ruin Problem: Random Walks and Absorption}
+{Jan 2024}
+{Beyond Certainty event, University of Tehran}
+
+\end{entries}
+
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+									%Honors and Awards%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Honors and Academic Distinctions}
+\begin{entries}
+
+\entry{National University Entrance Examination Rankings (Konkour)}
+{2018 \& 2023}
+\subtitle{Iran's nationwide competitive examinations for undergraduate
+and master's admission.}
+\begin{itemize}
+  \item Master's Entrance Examination in Computer Engineering
+    (2023; approximately 20,000 candidates):
+  \begin{itemize}
+    \item Rank 228 in Software Engineering, Bioinformatics,
+      Data Science, and Algorithms and Computation.
+    \item Rank 229 in Artificial Intelligence.
+    \item Rank 256 in Computer Networks, Cybersecurity, and IT.
+    \item Rank 269 in Computer Architecture.
+  \end{itemize}
+
+  \item Rank 126 out of 204,936 candidates in the Humanities Undergraduate Entrance Examination (2018).
+\end{itemize}
+
+\entrygap
+
+
+\Needspace{7\baselineskip}
+\entry{Kaggle Machine Learning Competitions}{2019}
+Achieved the following rankings through independent study
+during my undergraduate studies in economics:
+\begin{itemize}
+  \item Top 1\% in Titanic: Machine Learning from Disaster.
+  \item Top 2\% in Digit Recognizer.
+  \item Top 2\% in House Prices.
+\end{itemize}
+
+\entrygap
+\Needspace{7\baselineskip}
+\entry{National Honorable Mention -- 19th Khwarizmi Youth Festival}{2018}
+\subtitle{National Organization for Development of Exceptional Talents
+and Young Scholars, Ministry of Education, Iran}
+\begin{itemize}
+  \item Received an Honorable Mention at the national level for a
+    first-author research paper in social sciences and psychology
+    titled ``Study of the Causes and Contributing Factors Behind
+    the Formation of Germany's Totalitarian Movement''.
+\end{itemize}
+
+\entrygap
+
+\entry{National Organization for Development of Exceptional Talents (NODET)}
+{2015 -- 2018}
+\subtitle{Iran's national program for academically gifted students.}
+\begin{itemize}
+  \item Earned admission to a high school for academically gifted
+    students through a competitive entrance examination.
+  \item Ranked first by GPA in the school's Humanities track
+    for three consecutive academic years.
+\end{itemize}
+
+\end{entries}
+\entrygap
+
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+									%Skills%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Technical Skills}
+
+\begin{tabularx}{\textwidth}{@{}>{\bfseries}r@{\hspace{5pt}}X@{}}
+Programming Languages & Python, R, SQL, Bash, Solidity \\
+Frameworks and Tools & PennyLane, Qiskit, PyTorch, TensorFlow,
+scikit-learn, NumPy, SciPy, pandas, Matplotlib, Git, Linux, Docker, LaTeX \\
+Languages & English (Proficient), Persian (Native),
+Azerbaijani (Native)
+\end{tabularx}
+\entrygap
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+									%Refrences%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Academic References}
+\begin{entries}
+
+\entry{Dr. Ali Fahim}{Research Supervisor and Thesis Advisor}
+\subtitle{Assistant Professor, College of Engineering, University of Tehran}
+\href{https://scholar.google.com/citations?user=_C4Iif8AAAAJ&hl=en}
+{Google Scholar \,\faLink}
+\quad
+\textbf{Email:}
+\href{mailto:a.fahim@ut.ac.ir}{\nolinkurl{a.fahim@ut.ac.ir}}
+\entrygap
+
+\entry{Dr. Zahra Shaterzadeh-Yazdi}{Thesis Supervisor}
+\subtitle{Assistant Professor, College of Engineering, University of Tehran}
+\href{https://scholar.google.com/citations?user=c43cNbEAAAAJ&hl=en}
+{Google Scholar \,\faLink}
+\quad
+\textbf{Email:}
+\href{mailto:zahra.shaterzadeh@ut.ac.ir}
+{\nolinkurl{zahra.shaterzadeh@ut.ac.ir}}
+\entrygap
+
+\entry{Prof. Ali Masoudi-Nejad}{Research Supervisor}
+\subtitle{Full Professor, Institute of Biochemistry and Biophysics,
+University of Tehran}
+\subtitle{Founder and Head of the Bioinformatics Department}
+\subtitle{Founder of the Laboratory of Systems Biology and Bioinformatics (LBB)}
+\href{https://scholar.google.com/citations?user=KsYyCLAAAAAJ&hl=en}
+{Google Scholar \,\faLink}
+\quad
+\textbf{Email:}
+\href{mailto:amasoudin@ut.ac.ir}{\nolinkurl{amasoudin@ut.ac.ir}}
+
+\end{entries}
+\end{document}
+
+
+
+
