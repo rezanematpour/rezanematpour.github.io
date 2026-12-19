@@ -1,0 +1,237 @@
+# Website CV, based on _cv_source/Reza_Nematpour_CV.tex.
+cv:
+  name: Reza Nematpour
+  email: r.nematpour.g@gmail.com
+  website: https://linkedin.com/in/rezanematpour
+  sections:
+    Education:
+    - institution: University of Tehran
+      studyType: Master's Degree
+      area: Computer Engineering — Algorithms and Computation
+      faculty: School of Engineering Science, College of Engineering
+      start_date: 2023-09
+      end_date: 2026-12
+      highlights:
+      - Sep 2023 – Dec 2026 (expected)
+      - 'Expected graduation: December 2026'
+      - 'GPA: 18.17/20'
+      - 'Selected graduate coursework: Advanced Algorithms, Randomized Algorithms, Approximation Algorithms, Graph
+        and Network Algorithms, Online and Internet Algorithms, Machine Learning Algorithms, Quantum Machine Learning,
+        Distributed Systems.'
+    - institution: University of Tehran
+      studyType: Bachelor's Degree
+      area: Economics
+      faculty: Faculty of Economics
+      start_date: 2018-09
+      end_date: 2022-09
+      highlights:
+      - Sep 2018 – Sep 2022
+      - 'GPA: 16.84/20'
+    Research Interests:
+    - label: Areas
+      details: Mathematical Foundations of Machine Learning, Quantum Computing and Algorithms, Inductive Biases
+        and Learning Dynamics, Algorithm Design and Analysis, Algorithmic Game Theory, Quantitative Finance, Time-Series
+        Analysis
+    Research Experience:
+    - company: University of Tehran
+      position: Independent Research Project
+      start_date: 2026-09
+      end_date: Present
+      summary: 'Mathematical Structure and Learning Behavior of Variational Quantum Models: A Realized Variance
+        Forecasting Study'
+      highlights:
+      - Sep 2026 – Present
+      - Manuscript in preparation.
+      - 'Supervisor: Dr. Ali Fahim.'
+      - Investigating how mathematical structure, architectural design, and training mechanisms govern the expressivity,
+        inductive biases, learning dynamics, and generalization of variational quantum models, using realized variance
+        forecasting as an empirical testbed.
+      - Deriving functional representations of parameterized quantum circuits and characterizing their accessible
+        frequency spectra, Fourier coefficient constraints, and cross-feature interactions across encoding Hamiltonians,
+        data re-uploading schemes, entanglement topologies, and gate parameterizations.
+      - Examining how initialization, parameterization, and learning objectives influence gradients, loss landscapes,
+        convergence, and learned functions, distinguishing architectural limitations from optimization-induced learning
+        biases.
+    - company: University of Tehran
+      position: Master’s Thesis
+      start_date: 2025-01
+      end_date: 2026-12
+      summary: Investigation and Development of Novel Quantum Generative Adversarial Networks for Financial Time-Series
+        Forecasting
+      highlights:
+      - Jan 2025 – Dec 2026 (expected)
+      - 'Supervisor: Dr. Zahra Shaterzadeh-Yazdi.'
+      - 'Advisor: Dr. Ali Fahim.'
+      - Developed hybrid quantum–classical conditional GANs with QLSTM and hardware-efficient parameterized quantum
+        circuit generators for distributional forecasting and uncertainty quantification.
+      - Adapted and integrated economics-driven adversarial learning objectives into quantum generative models,
+        combining statistical forecasting accuracy, profitability, and risk-adjusted performance, with gradient
+        norm matching to balance competing optimization objectives.
+      - Investigated how different combinations of adversarial learning objectives influence gradient stability,
+        mode collapse, learning dynamics, and the statistical properties of generated conditional distributions.
+    - company: University of Tehran
+      position: Researcher
+      start_date: 2024-02
+      end_date: 2024-05
+      summary: Game-Theoretic Analysis of Viral Immune Escape with Learning-Based Computational Approximation
+      highlights:
+      - Feb 2024 – May 2024
+      - Laboratory of Systems Biology and Bioinformatics (LBB).
+      - 'Supervisor: Prof. Ali Masoudi-Nejad.'
+      - Investigated game-theoretic formulations of virus–host immune system interactions, focusing on the mathematical
+        modeling of strategic interactions within biological systems.
+      - Analyzed the computational limitations of game-theoretic models arising from combinatorial state-space growth,
+        investigating the feasibility of exact computational approaches.
+      - Explored machine learning-based approximation methods as alternatives to computationally prohibitive exact
+        approaches, investigating their potential to improve the tractability of combinatorial problems.
+    Teaching Experience:
+    - company: University of Tehran
+      position: Teaching Assistant — Quantum Algorithms and Computation
+      start_date: 2026-08
+      end_date: Present
+      summary: 'Course instructor: Dr. Zahra Shaterzadeh-Yazdi'
+      highlights:
+      - Aug 2026 – Present
+      - Designed the complete curriculum and all lecture materials for master’s and doctoral students from physics,
+        computer science, and electrical engineering.
+      - Deliver research-based lectures adapted to diverse academic backgrounds, advise the instructor weekly, design
+        quantum programming assignments, and assist in supervising student research projects.
+    - company: University of Tehran
+      position: Teaching Assistant — Advanced Algorithms
+      start_date: 2024-09
+      end_date: 2025-01
+      summary: 'Course instructor: Dr. Ali Moieni'
+      highlights:
+      - Sep 2024 – Jan 2025
+      - Assisted in teaching graduate-level algorithmic game theory, covering mechanism design and strategic decision-making
+        in multi-agent systems.
+      - Designed problem sets and tutorial sessions emphasizing mathematical reasoning and algorithmic problem-solving
+        in game theory.
+    - company: University of Tehran
+      position: Teaching Assistant — Distributed Systems
+      start_date: 2024-09
+      end_date: 2025-01
+      summary: 'Course instructor: Dr. Ali Kamandi'
+      highlights:
+      - Sep 2024 – Jan 2025
+      - Developed graduate-level teaching materials and designed and graded assignments and examinations.
+      - Designed and evaluated practical projects, guiding students through distributed computing concepts and software
+        implementation.
+    - company: University of Tehran
+      position: Instructor — Smart Contract Development
+      start_date: 2024-09
+      end_date: 2025-01
+      summary: 'Supervisor: Dr. Ali Kamandi'
+      highlights:
+      - Sep 2024 – Jan 2025
+      - Introduced and independently taught the University of Tehran’s first smart contract development course for
+        master’s students, covering cryptographic foundations, decentralized applications, and software testing
+        and verification.
+      - Designed assignments and testnet-based projects, guiding students from conceptual design to implementation.
+    - company: University of Tehran
+      position: Teaching Assistant — Economics of Engineering
+      start_date: 2024-01
+      end_date: 2024-06
+      summary: 'Course instructor: Dr. Ali Kamandi'
+      highlights:
+      - Jan 2024 – Jun 2024
+      - Independently designed and graded assignments and examinations for undergraduate students across engineering
+        disciplines.
+      - Guided students in applying economic analysis and decision-making methods to evaluate startup ideas through
+        their final projects.
+    - company: University of Tehran
+      position: Teaching Assistant — Computer Use in Economics
+      start_date: 2020-09
+      end_date: 2022-01
+      summary: 'Course instructors: Dr. Mehdi Naji and Saeed Saffari'
+      highlights:
+      - Sep 2020 – Jan 2022
+      - Assisted instructors in teaching Python, R, and Stata for economic and financial data analysis over three
+        consecutive semesters.
+      - Held tutoring sessions and provided technical assistance on statistical programming and applied econometrics.
+    Selected Talks:
+    - bullet: '**Quantum Models as Fourier Series** — Oct 2026, University of Tehran Quantum Science and Technology
+        Group.'
+    - bullet: '**Quantum Machine Learning: Advantages & Limitations** — Aug 2026, University of Tehran Quantum Science
+        and Technology Group.'
+    - bullet: '**Quantum Computing: Mathematical, Complexity-Theoretic, and Algorithmic Advantages and Limitations**
+        — Aug 2026, University of Tehran Quantum Science and Technology Group.'
+    - bullet: '**Generative Machine Learning: From Discriminative to Generative Models — VAE, GAN, and Diffusion**
+        — Jun 2026, University of Tehran Quantum Science and Technology Group.'
+    - bullet: '**Deep Learning for Sequential Data: An Introduction to RNN, GRU, LSTM, and Transformers** — May
+        2026, University of Tehran Quantum Science and Technology Group.'
+    - bullet: '**Cryptography: From RSA to Zero-Knowledge Proofs** — Nov 2025, School of Engineering Science, University
+        of Tehran.'
+    - bullet: '**Generative Adversarial Learning** — Nov 2024, School of Engineering Science, University of Tehran.'
+    - bullet: '**The Gambler’s Ruin Problem: Random Walks and Absorption** — Jan 2024, Beyond Certainty event, University
+        of Tehran.'
+    Honors and Awards:
+    - title: National University Entrance Examination Rankings (Konkour)
+      date: 2018 & 2023
+      awarder: Iran's nationwide competitive examinations for undergraduate and master's admission
+      highlights:
+      - 'Master''s Entrance Examination in Computer Engineering (2023; approximately 20,000 candidates): rank 228
+        in Software Engineering, Bioinformatics, Data Science, and Algorithms and Computation; rank 229 in Artificial
+        Intelligence; rank 256 in Computer Networks, Cybersecurity, and IT; rank 269 in Computer Architecture.'
+      - Rank 126 out of 204,936 candidates in the Humanities Undergraduate Entrance Examination (2018).
+    - title: Kaggle Machine Learning Competitions
+      date: '2019'
+      summary: Achieved through independent study during undergraduate studies in economics.
+      highlights:
+      - 'Top 1% in Titanic: Machine Learning from Disaster.'
+      - Top 2% in Digit Recognizer.
+      - Top 2% in House Prices.
+    - title: National Honorable Mention — 19th Khwarizmi Youth Festival
+      date: '2018'
+      awarder: National Organization for Development of Exceptional Talents and Young Scholars, Ministry of Education,
+        Iran
+      highlights:
+      - Received a national Honorable Mention for a first-author research paper in social sciences and psychology
+        titled “Study of the Causes and Contributing Factors Behind the Formation of Germany's Totalitarian Movement”.
+    - title: National Organization for Development of Exceptional Talents (NODET)
+      date: 2015–2018
+      summary: Iran's national program for academically gifted students.
+      highlights:
+      - Earned admission to a high school for academically gifted students through a competitive entrance examination.
+      - Ranked first by GPA in the school's Humanities track for three consecutive academic years.
+    Skills:
+    - name: Programming languages
+      keywords:
+      - Python
+      - R
+      - SQL
+      - Bash
+      - Solidity
+    - name: Frameworks and tools
+      keywords:
+      - PennyLane
+      - Qiskit
+      - PyTorch
+      - TensorFlow
+      - scikit-learn
+      - NumPy
+      - SciPy
+      - pandas
+      - Matplotlib
+      - Git
+      - Linux
+      - Docker
+      - LaTeX
+    Languages:
+    - name: English
+      summary: Proficient
+    - name: Persian
+      summary: Native
+    - name: Azerbaijani
+      summary: Native
+    References:
+    - name: Dr. Ali Fahim
+      reference: Research Supervisor and Thesis Advisor. Assistant Professor, College of Engineering, University
+        of Tehran. [Google Scholar](https://scholar.google.com/citations?user=_C4Iif8AAAAJ&hl=en). [a.fahim@ut.ac.ir](mailto:a.fahim@ut.ac.ir).
+    - name: Dr. Zahra Shaterzadeh-Yazdi
+      reference: Thesis Supervisor. Assistant Professor, College of Engineering, University of Tehran. [Google Scholar](https://scholar.google.com/citations?user=c43cNbEAAAAJ&hl=en).
+        [zahra.shaterzadeh@ut.ac.ir](mailto:zahra.shaterzadeh@ut.ac.ir).
+    - name: Prof. Ali Masoudi-Nejad
+      reference: Research Supervisor. Full Professor, Institute of Biochemistry and Biophysics, University of Tehran.
+        Founder and Head of the Bioinformatics Department. Founder of the Laboratory of Systems Biology and Bioinformatics
+        (LBB). [Google Scholar](https://scholar.google.com/citations?user=KsYyCLAAAAAJ&hl=en). [amasoudin@ut.ac.ir](mailto:amasoudin@ut.ac.ir).
